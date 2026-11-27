@@ -10,6 +10,13 @@ Flows.Flow
 Flows.InvalidSpanError
 ```
 
+## Parameters
+
+```@docs
+set_param!
+ParamTerm
+```
+
 ## System wrapper
 
 ```@docs

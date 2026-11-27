@@ -26,6 +26,7 @@ makedocs(
             "Linearised dynamics"       => "linearised.md",
             "Symmetry transformations"  => "symmetry.md",
             "Quadrature equations"      => "quadrature.md",
+            "Changing a parameter"      => "parameters.md",
         ],
         "Practice" => [
             "Cookbook"                  => "cookbook.md",
