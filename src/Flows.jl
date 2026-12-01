@@ -26,6 +26,8 @@ export simps, trapz
 
 export RK4, CNRK2, CB3R2R2, CB3R2R3e, CB3R2R3c, CB4R3R4
 
+export set_param!, ParamTerm
+
 include("couple.jl")
 include("tableaux.jl")
 include("stagecache.jl")
@@ -50,5 +52,6 @@ include("imca.jl")
 include("stepper.jl")
 include("integrator.jl")
 include("utils.jl")
+include("set_param.jl")
 
 end
